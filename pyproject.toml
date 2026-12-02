@@ -7,7 +7,7 @@ name = "langgraph-bigtool"
 version = "0.0.3"
 description = "Build LangGraph agents with large numbers of tools"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "langgraph>=0.3.0",
 ]
@@ -38,7 +38,7 @@ asyncio_mode = "auto"
 
 [tool.ruff]
 line-length = 88
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
