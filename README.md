@@ -1,5 +1,8 @@
 # langgraph-bigtool
 
+> [!IMPORTANT]
+> We no longer maintain `langgraph-bigtool`. To let your agent discover tools on demand, use LangChain's [built-in tool search middleware](https://docs.langchain.com/oss/python/langchain/middleware/built-in#tool-search).
+
 `langgraph-bigtool` is a Python library for creating
 [LangGraph](https://langchain-ai.github.io/langgraph/) agents that can access large
 numbers of tools. It leverages LangGraph's long-term
